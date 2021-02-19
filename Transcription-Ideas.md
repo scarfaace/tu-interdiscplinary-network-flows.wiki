@@ -5,7 +5,7 @@
 - we can use:
   - IP packet length
   - IP packet header information
-- use BINNING!
+- use **BINNING**!
   - if I use IP packet length, do not use the same bins!
   - it is not efficient to do that!
   - probably 99% of packets are smaller than 10k bytes (maybe even less)
