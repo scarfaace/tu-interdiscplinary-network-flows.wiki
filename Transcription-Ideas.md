@@ -19,4 +19,4 @@
 - authenticates and encrypts the packets of data to provide secure encrypted communication between two computers over an Internet Protocol network
 - it is used in virtual private networks (VPNs).
 
-[[wiki/img/ipsec.png]]
+![IPSec encryption schema](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ipsec.png)
