@@ -18,5 +18,9 @@
 - https://en.wikipedia.org/wiki/IPsec
 - authenticates and encrypts the packets of data to provide secure encrypted communication between two computers over an Internet Protocol network
 - it is used in virtual private networks (VPNs).
-
+- the following image shows us that the following elements get encrypted:
+  - IP header
+  - other headers (e.g. TCP header)
+  - payloads
 ![IPSec encryption schema](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ipsec.png)
+- it means that we can not extract anything non-encrypted from the IP packet (IP header as well as the whole IP payload)
