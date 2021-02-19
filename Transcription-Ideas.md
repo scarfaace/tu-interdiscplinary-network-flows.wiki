@@ -24,3 +24,6 @@
   - payloads
 - ![IPSec encryption schema](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ipsec.png)
 - it means that we can not extract anything non-encrypted from the IP packet (IP header as well as the whole IP payload)
+
+### SSL vs IPSec
+![http://www.iwar.org.uk/comsec/resources/standards/germany/itbpm/s/s4090.htm](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ISO-OSI_SSL-IPSec.gif)
