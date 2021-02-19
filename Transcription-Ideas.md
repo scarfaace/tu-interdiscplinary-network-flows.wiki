@@ -22,5 +22,5 @@
   - IP header
   - other headers (e.g. TCP header)
   - payloads
-![IPSec encryption schema](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ipsec.png)
+- ![IPSec encryption schema](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ipsec.png)
 - it means that we can not extract anything non-encrypted from the IP packet (IP header as well as the whole IP payload)
