@@ -11,6 +11,26 @@
   - probably 99% of packets are smaller than 10k bytes (maybe even less)
   - therefore use most of the characters for binning first 10k bytes and few remaining characters for binning > 10k bytes
 
+---
+
+## Flows Definition Distinction
+
+[[source]](https://ieeexplore.ieee.org/document/9260017#:~:text=Cross-Layer%20Profiling%20of%20Encrypted%20Network%20Data%20for%20Anomaly%20Detection,-Abstract:%20In%20January&text=The%20cross-layer%20multi-key,for%20other%20types%20of%20attacks.)
+
+### 5-tuple
+- 5 attributes - “sourceIPAddress”, “destinationIPAddress”, “sourceTransportPort”, “destinationTransportPort”, “protocol-Identifier” 
+- such 5-tuple datasamples (entries) capture information about the _application_
+
+### 2-tuple
+- 2 attributes - “sourceIPAddress”, “destinationIPAddress”
+- such 2-tuple datasamples profile _conversations_ between hosts (**this is our case - what we want!**)
+
+### 1-tuple
+- 1 attribute - either “sourceIPAddress” or “destinationIPAddress”
+- such 1-tuple datasamples profile endpoint behaviors
+
+---
+
 ## Security Protocols
 - we care only about TCP/IP communication
 
