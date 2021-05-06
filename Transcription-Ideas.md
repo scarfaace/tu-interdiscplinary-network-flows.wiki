@@ -47,6 +47,6 @@
 
 ### SSL vs IPSec
 - the following picture taken from [this page](http://www.iwar.org.uk/comsec/resources/standards/germany/itbpm/s/s4090.htm) shows that:
-  - IPSec encrypts everything from Switching Layer upwards (the whole IP packet)
-  - SSL encrypts everything from Transport Layer upwards (the whole TCP packet, excluded IP header)
+  - IPSec encrypts everything from Switching Layer upwards (the whole IP packet, therefore we can not get protocol identifier (TCP/UDP,...))
+  - SSL encrypts everything from Transport Layer upwards (protocol identifier is available)
 - ![http://www.iwar.org.uk/comsec/resources/standards/germany/itbpm/s/s4090.htm](https://github.com/scarfaace/tu-interdiscplinary-network-flows/blob/main/wiki/img/ISO-OSI_SSL-IPSec.gif)
